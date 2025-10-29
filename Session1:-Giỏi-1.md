@@ -28,5 +28,5 @@ e. Một khách hàng có thể viết nhiều đánh giá cho các khách sạn
 # 4. Vẽ bảng ERD
 
 
-<img width="770" height="843" alt="khó1 drawio" src="https://github.com/user-attachments/assets/3867c750-085b-485e-8e78-a4d73b795676" />
+<img width="1663" height="932" alt="image" src="https://github.com/user-attachments/assets/1076bf46-926a-4b9e-9660-622eec25ed77" />
 
