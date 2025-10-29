@@ -1,8 +1,8 @@
 # 1.	Xác định các thực thể và thuộc tính chính
-Thực thể: Sinh viên (Thuộc tính chính: Mã sinh viên)
-Thực thể: Môn học (Thuộc tính chính: Mã môn)
-Thực thể: Giảng viên(Thuộc tính chính: Mã giảng viên)
-Thực thể: Lớp học phần (Thuộc tính chính: Mã lớp học phần)
+- Thực thể: Sinh viên (Thuộc tính: mã sinh viên, họ tên, ngày sinh, giới tính, email, khoa)
+- Thực thể: Môn học (Thuộc tính: mã môn, tên môn, số tín chỉ, khoa phụ trách)
+- Thực thể: Giảng viên(Thuộc tính: mã giảng viên, họ tên, học vị, email, khoa)
+- Thực thể: Lớp học phần (Thuộc tính: mã lớp học phần, học kỳ, năm học, phòng học)
 # 2.	Xác định mối quan hệ giữa các thực thể
 a. Giảng viên dạy Lớp học phần nào
 - Mối quan hệ: 1- N . Một giảng viên có thể dạy nhiều lớp học phần, nhưng một lớp học phần chỉ do một giảng viên phụ trách chính
