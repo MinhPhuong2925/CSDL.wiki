@@ -6,8 +6,10 @@ Thực thể: Lớp học phần (Thuộc tính chính: Mã lớp học phần)
 # 2.	Xác định mối quan hệ giữa các thực thể
 a. Giảng viên dạy Lớp học phần nào
 - Mối quan hệ: 1- N . Một giảng viên có thể dạy nhiều lớp học phần, nhưng một lớp học phần chỉ do một giảng viên phụ trách chính
+
 b. Lớp học phần thuộc về Môn học nào
 - Mối quan hệ: N - 1 . Một môn học có thể có nhiều lớp học khác nhau theo kỳ học, nhưng mỗi lớp học phần chỉ thuộc về một môn học cụ thể
+
 c. Sinh viên đăng ký Lớp học phần nào
 - Mối quan hệ: N – N . Một sinh viên có thể đăng ký nhiều lớp học phần, và một lớp học phần có thể có nhiều sinh viên đăng ký
 - Bảng trung gian: Đăng ký được tạo ra để tách mối quan hệ N - N.
