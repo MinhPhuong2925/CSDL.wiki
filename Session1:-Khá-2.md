@@ -6,8 +6,10 @@
 # 2.	Xác định mối quan hệ giữa các thực thể
 a. Khách hàng đặt Đơn hàng
 - Mối quan hệ: 1- N . Một Khách hàng có thể đặt nhiều Đơn hàng, nhưng mỗi Đơn hàng chỉ thuộc về một Khách hàng cụ thể
+
 b. Đơn hàng chứa Sản phẩm
 - Mối quan hệ: N - N . Một Đơn hàng có thể chứa nhiều Sản phẩm, và một Sản phẩm có thể nằm trong nhiều Đơn hàng khác nhau. Bảng trung gian: Chi tiết đơn hàng được tạo ra để tách mối quan hệ N - N.
+
 c. Nhân viên xử lý Đơn hàng
 - Mối quan hệ: 1 – N . Một Nhân viên có thể xử lý nhiều Đơn hàng, nhưng mỗi Đơn hàng thường chỉ do một Nhân viên chính phụ trách xử lý
 
