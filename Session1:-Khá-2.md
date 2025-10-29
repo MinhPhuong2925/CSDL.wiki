@@ -1,8 +1,8 @@
 # 1.	Xác định các thực thể và thuộc tính chính
-- Thực thể: Khách hàng (Thuộc tính chính: Mã khách hàng)
-- Thực thể: Sản phẩm (Thuộc tính chính: Mã đơn)
-- Thực thể: Đơn hàng (Thuộc tính chính: Mã đơn)
-- Thực thể: Nhân viên (Thuộc tính chính: Mã nhân viên)
+- Thực thể: Khách hàng (Thuộc tính: mã khách hàng, họ tên, email, số điện thoại, địa chỉ)
+- Thực thể: Sản phẩm (Thuộc tính: mã sản phẩm, tên sản phẩm, giá, mô tả, loại hàng)
+- Thực thể: Đơn hàng (Thuộc tính: mã đơn, ngày đặt hàng, tổng tiền, trạng thái
+- Thực thể: Nhân viên (Thuộc tính: mã nhân viên, họ tên, vị trí, ngày vào làm
 # 2.	Xác định mối quan hệ giữa các thực thể
 a. Khách hàng đặt Đơn hàng
 - Mối quan hệ: 1- N . Một Khách hàng có thể đặt nhiều Đơn hàng, nhưng mỗi Đơn hàng chỉ thuộc về một Khách hàng cụ thể
