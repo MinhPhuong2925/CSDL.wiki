@@ -25,4 +25,4 @@ c. Nhân viên xử lý Đơn hàng
 - Thực thể: Sản phẩm (Khóa chính: Mã sản phẩm)
 - Thực thể: Nhân viên (Khóa chính: Mã nhân viên)
 - Thực thể: Đơn hàng (Khóa chính: Mã đơn; Khóa ngoại: Mã khách hàng, Mã nhân viên, Mã sản phẩm)
-- Đăng kí (Khóa ngoại: Mã đơn, Mã sản phẩm)
+- Chi tiết đơn hàng (Khóa ngoại: Mã đơn, Mã nhân viên, Mã sản phẩm)
