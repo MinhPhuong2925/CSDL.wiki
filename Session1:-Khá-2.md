@@ -16,7 +16,8 @@ c. Nhân viên xử lý Đơn hàng
 
 # 3. Vẽ bảng ERD
 
-<img width="1637" height="808" alt="SS1 khá 2 drawio" src="https://github.com/user-attachments/assets/cfca7eb4-8a3c-4a94-afb2-84b1bef10840" />
+<img width="1637" height="809" alt="2 drawio" src="https://github.com/user-attachments/assets/86eda56f-9e8a-4cbc-bb39-7282f627a36a" />
+
 
 
 # 4. Chỉ rõ khóa chính, khóa ngoại, và thuộc tính đa trị
